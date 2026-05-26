@@ -1,0 +1,1 @@
+# part-wms-plugin-cli
